@@ -135,37 +135,3 @@ Use the boolean literals directly.
 
 ### Example
 Output: `1`.
-
-## Problem 09: Create a None value
-
-### Task
-Create a variable with None and print its value and type.
-
-### Input
-No input.
-
-### Expected Output
-None and NoneType.
-
-### Constraints
-Do not quote None.
-
-### Example
-Output includes `None` and `NoneType`.
-
-## Problem 10: Use type checks
-
-### Task
-Create a value and print whether its type is int.
-
-### Input
-No input.
-
-### Expected Output
-True or False.
-
-### Constraints
-Use `isinstance()`.
-
-### Example
-For 25, output `True`.
