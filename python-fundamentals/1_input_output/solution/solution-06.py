@@ -1,2 +1,3 @@
-﻿name = input()
-print(f"Hello, {name}!")
+﻿first_name = input()
+last_name = input()
+print(first_name, last_name, sep="-")

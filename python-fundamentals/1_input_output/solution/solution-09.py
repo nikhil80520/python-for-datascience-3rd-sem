@@ -1,5 +1,3 @@
-﻿name = input()
-age = input()
-print("Student Card")
-print("Name:", name)
-print("Age:", age)
+﻿item = input()
+price = input()
+print(f"Item: {item} | Price: {price}")

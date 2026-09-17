@@ -1,2 +1,5 @@
-﻿sentence = input()
-print(f"[{sentence}]")
+﻿name = input()
+age = input()
+print("Student Card")
+print("Name:", name)
+print("Age:", age)

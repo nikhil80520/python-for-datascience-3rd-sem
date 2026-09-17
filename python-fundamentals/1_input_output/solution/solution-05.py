@@ -1,3 +1,2 @@
-﻿name = "Asha"
-city = "Delhi"
-print(name, city)
+﻿name = input()
+print(f"Hello, {name}!")
