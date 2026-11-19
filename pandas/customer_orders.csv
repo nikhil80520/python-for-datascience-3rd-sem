@@ -1,0 +1,209 @@
+order_id,customer_name,category,city,gender,age,items_count,order_amount,rating,tier,express_delivery,order_date,tags
+2001,Karan Pawar,Sports,pune,Female,33.1,9,57485.6,1.9,Bronze,No,2024-10-11,Festival
+2002,Diya Mehta,Grocery,Pune,Female,37.6,7,63552.2,1.9,Bronze,No,2024-09-27,Cash|Laptop|Card
+2003,Aarav Sharma,Electronics,pune ,Male,31.0,8,80488.8,,Silver,No,2024-09-18,UPI
+2004,Tara Shinde,Grocery,pune,Male,48.2,6,36497.1,4.6,Silver,Yes,2024-08-23,Member|Laptop
+2005,Kabir Verma,Home,pune,Female,36.1,4,63479.5,3.6,Gold,Yes,2024-10-10,Festival|Mobile|Discount
+2006,Pooja Deshmukh,Fashion, Nagpur,Male,43.7,4,14402.7,3.6,Bronze,No,2024-08-27,Discount
+2007,Pooja Deshmukh,Home,Solapur,Male,35.1,10,36142.9,4.1,Gold,No,2024-01-12,Laptop|Card
+2008,Rohan Kulkarni,Electronics,Nagpur,Male,61.9,7,9768.3,3.1,Silver,No,2024-06-22,Discount|Laptop
+2009,Tara Shinde,Sports,Hyderabad,Male,43.6,4,42360.5,2.2,Silver,No,2024-02-14,UPI
+2010,Diya Mehta,Sports,Solapur,Male,35.4,7,35577.7,1.9,Gold,Yes,2024-10-10,Festival|Mobile|UPI
+2011,Karan Pawar,Grocery,Hyderabad,Male,39.6,1,80952.0,2.8,Bronze,Yes,2024-12-28,Discount
+2012,Tara Shinde,Beauty,Nagpur,Female,33.6,6,4231.8,4.4,Bronze,Yes,2024-12-21,Card
+2013,Sam Jadhav,Fashion,pune ,Male,30.5,8,950000.0,3.8,Bronze,Yes,2024-01-20,UPI|Discount|Mobile
+2014,Vikram Singh,Beauty,Bengaluru,Female,50.6,7,,4.5,Silver,No,2024-08-09,UPI|Card|Laptop
+2015,Diya Mehta,Electronics,Nagpur,Female,33.9,7,80871.4,4.7,Bronze,No,2024-11-26,Festival
+2016,Anjali Iyer,Sports,MUMBAI,Male,51.5,3,72930.1,2.1,Bronze,Yes,2024-10-19,Discount|Mobile
+2017,Amit Patil,Grocery,Solapur,Female,60.0,8,9796.1,4.5,Gold,No,2024-04-24,UPI
+2018,Aarav Sharma,Sports,Pune,Female,49.3,1,58754.3,2.6,Gold,No,2024-01-19,Mobile
+2019,Aarav Sharma,Beauty,Mumbai,Female,28.9,3,46962.9,3.7,Gold,No,2024-08-06,Laptop
+2020,Diya Mehta,Beauty,MUMBAI,Male,51.3,9,83149.9,3.5,Gold,Yes,2024-09-21,Laptop|Card|Cash
+2021,Pooja Deshmukh,Fashion,pune,Male,32.3,10,31449.3,3.1,Silver,No,2024-12-20,Discount
+2022,Pooja Deshmukh,Fashion,pune,Male,45.2,6,34744.7,2.8,Bronze,No,2024-07-05,Mobile|Cash
+2023,Vikram Singh,Grocery,Pune,Male,52.2,2,17349.0,2.9,Silver,Yes,2024-11-08,Cash
+2024,Anjali Iyer,Fashion,Pune,Female,45.5,8,11700.3,2.9,Bronze,Yes,2024-01-19,Festival|Mobile|Discount
+2025,Aarav Sharma,Beauty, Nagpur,Male,61.2,2,72310.8,2.3,Silver,Yes,2024-12-04,Laptop
+2026,Vikram Singh,Beauty,Hyderabad,Male,55.1,9,39468.9,3.4,Bronze,Yes,2024-04-01,Festival|Member|Mobile
+2027,Pooja Deshmukh,Electronics, Nagpur,Female,33.1,8,56841.2,2.2,Bronze,No,2024-08-11,Festival|Discount
+2028,Tara Shinde,Beauty,Nagpur,Male,35.8,1,55082.3,3.4,Bronze,Yes,2024-07-05,Mobile
+2029,Karan Pawar,Grocery,Bengaluru,Male,33.4,3,51361.7,4.7,Silver,No,2024-07-23,Cash|Festival
+2030,Tara Shinde,Home,Solapur,Male,50.0,7,3283.3,2.9,Gold,Yes,2024-04-14,Member|Card|Festival
+2031,Vikram Singh,Electronics,Pune,Female,26.2,3,67197.3,4.1,Gold,No,2024-09-25,Cash|Festival
+2032,Amit Patil,Electronics,Hyderabad,Male,22.9,2,21838.0,4.4,Silver,No,2024-10-16,UPI|Mobile
+2033,Pooja Deshmukh,Grocery,Solapur,Female,23.2,8,12014.6,4.4,Bronze,Yes,2024-12-24,Festival|Mobile
+2034,Sneha Nair,Grocery,Nagpur,Female,33.0,5,48642.3,2.6,Bronze,No,2024-01-23,Cash|Discount|Card
+2035,Anjali Iyer,Fashion,Bengaluru,Female,59.7,6,7228.9,,Silver,No,2024-03-17,Discount|Cash
+2036,Kabir Verma,Electronics,MUMBAI,Female,,10,,2.4,Gold,Yes,2024-04-18,Card|Discount|Cash
+2037,Vihaan More,Fashion, Nagpur,Female,,7,18797.6,3.7,Gold,Yes,2024-06-22,Discount
+2038,Meera Rao,Beauty,Nagpur,Male,25.2,2,19531.9,4.2,Bronze,No,2024-08-17,Mobile
+2039,Aarav Sharma,Electronics,pune,Female,21.5,6,74119.6,3.9,Gold,Yes,2024-07-11,UPI|Festival
+2040,Vihaan More,Electronics, Nagpur,Female,32.7,9,28934.7,2.4,Gold,Yes,2024-03-15,Discount
+2041,Vihaan More,Sports,Mumbai,Female,40.6,7,13820.8,4.3,Gold,Yes,2024-09-11,Discount|Member|Card
+2042,Rohan Kulkarni,Home, Nagpur,Male,35.0,6,76694.3,3.4,Bronze,Yes,2024-09-12,Mobile|UPI
+2043,Tara Shinde,Electronics,Nagpur,Female,60.6,8,,4.2,Gold,Yes,2024-11-25,Discount
+2044,Amit Patil,Beauty,Pune,Female,31.4,9,73176.9,4.2,Bronze,No,2024-12-22,Card|Laptop|Discount
+2045,Neha Joshi,Fashion,Bengaluru,Male,56.3,1,,3.2,Silver,Yes,2024-11-26,Discount
+2046,Kabir Verma,Fashion,Nagpur,Female,98.0,10,12354.3,4.8,Silver,No,2024-12-09,Discount|Mobile
+2047,Rohan Kulkarni,Sports,Pune,Female,23.7,2,22429.6,3.6,Bronze,No,2024-10-16,Mobile|Discount
+2048,Pooja Deshmukh,Home,Pune,Male,,4,,3.8,Gold,No,2024-04-08,Laptop|Cash
+2049,Vihaan More,Beauty, Nagpur,Female,44.7,5,56698.3,3.8,Silver,Yes,2024-05-18,Laptop|Mobile
+2050,Neha Joshi,Fashion,Bengaluru,Male,49.1,4,3652.6,,Bronze,Yes,2024-05-08,Member|UPI
+2051,Diya Mehta,Grocery,Nagpur,Female,27.2,2,2740.8,3.8,Gold,Yes,2024-05-25,Member|Festival|Cash
+2052,Diya Mehta,Beauty,Nagpur,Female,54.3,7,67463.7,2.3,Silver,No,2024-05-23,Laptop
+2053,Amit Patil,Beauty,pune,Female,59.9,2,21367.3,2.0,Bronze,No,2024-04-23,Festival|UPI
+2054,Diya Mehta,Home,Hyderabad,Male,24.5,2,28534.9,3.2,Gold,No,2024-12-16,Discount|Laptop|Card
+2055,Neha Joshi,Fashion,Solapur,Male,31.2,8,16049.6,2.8,Gold,No,2024-06-16,Mobile
+2056,Meera Rao,Beauty,Hyderabad,Male,43.9,3,5875.3,2.7,Bronze,No,2024-06-18,Festival|Cash|Card
+2057,Neha Joshi,Sports,Nagpur,Male,38.1,5,63433.5,2.0,Gold,Yes,2024-12-09,Laptop
+2058,Anjali Iyer,Sports, Nagpur,Female,45.4,1,45428.1,3.4,Silver,Yes,2024-05-04,Festival
+2059,Kabir Verma,Fashion,MUMBAI,Male,46.4,1,63763.1,2.8,Bronze,No,2024-10-22,Discount|Member|Mobile
+2060,Vihaan More,Sports,Nagpur,Male,52.8,6,41266.5,3.2,Gold,Yes,2024-09-13,Laptop|Cash|Discount
+2061,Aarav Sharma,Grocery,Mumbai,Male,36.6,1,66464.4,2.0,Gold,No,2024-07-27,Member|Discount|Card
+2062,Tara Shinde,Home,Pune,Female,58.2,5,44355.4,4.5,Gold,No,2024-06-25,Laptop|Card|Festival
+2063,Sneha Nair,Sports,pune ,Female,33.2,6,10606.0,2.0,Gold,No,2024-03-10,Member|Card|Mobile
+2064,Vikram Singh,Sports,Nagpur,Female,45.1,6,43570.5,4.6,Gold,Yes,2024-01-10,UPI|Mobile|Member
+2065,Diya Mehta,Grocery,Mumbai,Female,38.6,7,80442.2,4.5,Bronze,Yes,2024-12-03,UPI
+2066,Sam Jadhav,Home,Mumbai,Female,44.3,3,5121.0,3.8,Silver,Yes,2024-06-15,Festival
+2067,Amit Patil,Beauty,Solapur,Male,23.5,4,66899.5,3.4,Silver,No,2024-11-09,Discount
+2068,Diya Mehta,Home,Bengaluru,Male,60.4,9,73892.9,3.3,Bronze,Yes,2024-12-16,Cash
+2069,Vikram Singh,Electronics,Nagpur,Female,25.1,7,45041.2,3.6,Gold,Yes,2024-04-07,Discount
+2070,Kabir Verma,Fashion,Bengaluru,Female,52.3,10,39746.6,4.3,Silver,Yes,2024-09-09,Member|Cash|UPI
+2071,Meera Rao,Fashion,MUMBAI,Male,46.6,3,81996.2,4.7,Silver,No,2024-09-23,Member|Laptop|Discount
+2072,Karan Pawar,Electronics, Nagpur,Female,31.9,3,6578.9,3.2,Silver,Yes,2024-05-05,UPI
+2073,Anjali Iyer,Grocery,pune ,Female,24.3,3,41495.0,4.4,Gold,Yes,2024-02-20,Festival|UPI|Member
+2074,Sam Jadhav,Electronics, Nagpur,Male,30.8,2,,3.9,Bronze,No,2024-12-19,Mobile|Member|Cash
+2075,Meera Rao,Beauty,Mumbai,Female,43.6,10,58789.1,2.8,Silver,Yes,2024-04-08,Festival
+2076,Neha Joshi,Beauty,Pune,Female,27.4,7,42437.4,3.3,Bronze,No,2024-01-22,Card
+2077,Anjali Iyer,Fashion,Pune,Female,37.7,10,77460.0,2.3,Silver,No,2024-09-08,Cash
+2078,Pooja Deshmukh,Beauty,Bengaluru,Female,49.3,4,7636.5,2.0,Bronze,Yes,2024-11-08,Discount
+2079,Tara Shinde,Fashion, Nagpur,Male,40.3,8,8246.0,2.1,Gold,No,2024-01-04,Mobile|Festival|Cash
+2080,Diya Mehta,Electronics,Mumbai,Female,22.3,10,52292.8,4.7,Gold,Yes,2024-07-11,Festival|UPI
+2081,Aarav Sharma,Electronics,Solapur,Male,32.8,3,,2.9,Gold,No,2024-12-16,Festival|Discount
+2082,Karan Pawar,Sports,pune,Female,32.6,4,24463.8,4.1,Bronze,Yes,2024-02-22,Discount|Laptop|Card
+2083,Pooja Deshmukh,Sports, Nagpur,Female,56.2,8,54361.9,3.4,Gold,No,2024-03-01,Card|Laptop
+2084,Vihaan More,Electronics,Bengaluru,Female,23.9,5,47287.8,2.4,Gold,Yes,2024-09-06,UPI|Member|Discount
+2085,Kabir Verma,Fashion,pune ,Male,30.6,8,28653.0,2.6,Silver,Yes,2024-07-21,Festival|Mobile
+2086,Diya Mehta,Electronics,Bengaluru,Female,31.8,5,84551.4,3.2,Bronze,Yes,2024-08-16,UPI|Laptop
+2087,Meera Rao,Electronics,Mumbai,Female,53.4,1,45801.5,3.2,Bronze,Yes,2024-11-07,Cash
+2088,Pooja Deshmukh,Grocery,Nagpur,Female,45.2,8,39385.2,3.5,Silver,No,2024-05-11,Member
+2089,Meera Rao,Electronics,Solapur,Male,54.0,5,52053.1,2.3,Gold,Yes,2024-05-21,Laptop|Mobile
+2090,Diya Mehta,Beauty,Mumbai,Female,29.1,9,9781.4,3.0,Silver,Yes,2024-01-25,UPI
+2091,Amit Patil,Fashion,Solapur,Male,25.7,3,60098.6,2.7,Gold,Yes,2024-02-21,Discount
+2092,Kabir Verma,Grocery,Hyderabad,Male,30.2,2,72708.2,,Bronze,Yes,2024-10-08,Member|Cash|UPI
+2093,Sneha Nair,Sports,Hyderabad,Female,27.1,8,55851.5,2.9,Gold,No,2024-09-24,Mobile
+2094,Karan Pawar,Home,Pune,Male,31.9,6,65708.4,3.7,Silver,Yes,2024-12-28,UPI|Card|Cash
+2095,Meera Rao,Fashion,Solapur,Male,26.8,10,61690.1,4.3,Gold,No,2024-01-06,Discount
+2096,Neha Joshi,Beauty, Nagpur,Female,,5,19454.4,3.9,Silver,Yes,2024-07-27,Cash|Festival|Laptop
+2097,Rohan Kulkarni,Fashion,pune ,Male,53.5,7,39204.8,2.0,Gold,No,2024-03-02,Card|Cash
+2098,Neha Joshi,Sports,pune,Female,45.4,5,20579.2,2.1,Bronze,No,2024-07-26,Discount
+2099,Neha Joshi,Beauty,Bengaluru,Male,,8,29800.8,,Bronze,No,2024-08-06,Festival|Laptop|Mobile
+2100,Pooja Deshmukh,Beauty,Hyderabad,Male,,5,39367.2,2.7,Bronze,No,2024-12-28,Festival|Member
+2101,Karan Pawar,Home,Bengaluru,Female,39.0,4,36235.1,4.1,Gold,Yes,2024-05-02,Cash|Festival|Laptop
+2102,Kabir Verma,Fashion,Bengaluru,Female,40.2,7,9439.7,3.9,Silver,No,2024-01-10,Card|Mobile|Laptop
+2103,Tara Shinde,Home,pune ,Female,33.5,8,37134.8,4.7,Bronze,No,2024-10-20,UPI|Member
+2104,Sam Jadhav,Home,Mumbai,Male,37.5,2,57036.5,4.6,Silver,No,2024-02-11,Discount|Festival
+2105,Karan Pawar,Fashion,Bengaluru,Female,32.2,4,32754.1,2.9,,Yes,2024-05-15,Laptop
+2106,Karan Pawar,Electronics,Solapur,Female,43.1,7,14245.4,3.7,Bronze,Yes,2024-11-18,Festival|Member|Cash
+2107,Diya Mehta,Electronics,pune ,Female,38.9,10,78569.3,2.3,Bronze,Yes,2024-09-16,Mobile
+2108,Anjali Iyer,Sports,Hyderabad,Female,,6,7105.6,2.9,Bronze,No,2024-03-28,Member|Card
+2109,Karan Pawar,Home,Nagpur,Female,,10,70953.0,4.9,Silver,No,2024-09-15,Festival|Discount
+2110,Rohan Kulkarni,Grocery,Bengaluru,Female,51.1,5,9284.7,4.0,Silver,No,2024-05-07,Festival
+2111,Vikram Singh,Home,Pune,Female,45.8,5,9563.1,3.1,Gold,No,2024-02-11,Mobile
+2112,Tara Shinde,Home,pune ,Male,22.1,1,63189.5,3.7,Silver,Yes,2024-03-24,Card
+2113,Pooja Deshmukh,Home,Mumbai,Female,30.4,7,69282.7,4.8,Gold,No,2024-08-21,Mobile
+2114,Rohan Kulkarni,Sports,MUMBAI,Male,48.6,5,47957.0,2.8,Silver,Yes,2024-05-23,Festival
+2115,Sneha Nair,Electronics,Hyderabad,Male,56.3,1,50469.8,3.0,Silver,No,2024-03-01,Cash|Laptop|Discount
+2116,Amit Patil,Sports,Hyderabad,Female,45.1,10,,4.3,Bronze,No,2024-12-11,Laptop|UPI
+2117,Kabir Verma,Sports,MUMBAI,Male,21.9,1,29025.4,4.4,Gold,No,2024-05-19,UPI
+2118,Sam Jadhav,Sports,Solapur,Male,52.4,10,11706.3,3.9,Bronze,No,2024-11-25,Member|Cash
+2119,Karan Pawar,Electronics,Nagpur,Male,54.7,8,31025.4,4.5,Silver,Yes,2024-04-06,Card|Member
+2120,Tara Shinde,Electronics,Hyderabad,Male,44.6,5,57055.9,4.2,Silver,No,2024-10-28,Cash
+2121,Vikram Singh,Home,Hyderabad,Male,52.3,4,64148.7,4.0,Bronze,Yes,2024-11-13,Member|Mobile
+2122,Pooja Deshmukh,Sports,Mumbai,Male,28.2,10,73985.7,3.5,Gold,No,2024-07-17,Festival|UPI|Member
+2123,Karan Pawar,Grocery,Hyderabad,Male,42.3,6,61708.6,3.9,Silver,Yes,2024-06-03,Laptop
+2124,Neha Joshi,Electronics,pune ,Male,39.1,4,82361.3,3.2,Silver,No,2024-07-22,Card|Mobile|Festival
+2125,Meera Rao,Fashion,Solapur,Male,,4,51634.2,,Bronze,Yes,2024-02-06,Festival|UPI
+2126,Vihaan More,Fashion,Nagpur,Male,61.9,10,,3.0,Silver,No,2024-03-16,Festival|Discount
+2127,Vihaan More,Fashion,Pune,Female,38.9,5,49756.2,,Silver,No,2024-06-08,Discount
+2128,Aarav Sharma,Beauty,Nagpur,Male,54.4,3,19263.7,2.5,Silver,Yes,2024-01-09,Cash|Laptop|Discount
+2129,Pooja Deshmukh,Home,Solapur,Male,60.7,2,56337.5,4.8,Gold,Yes,2024-07-08,Cash
+2130,Meera Rao,Fashion, Nagpur,Female,40.3,1,20224.4,,Silver,Yes,2024-08-25,Mobile|Cash
+2131,Aarav Sharma,Home,pune ,Female,,5,10536.2,2.5,Silver,Yes,2024-05-11,Cash|UPI
+2132,Vihaan More,Fashion, Nagpur,Female,34.2,8,72088.7,2.2,Silver,No,2024-05-19,Festival
+2133,Neha Joshi,Grocery,Solapur,Male,25.3,1,32191.3,2.0,Bronze,No,2024-12-19,Festival|Cash
+2134,Amit Patil,Home,Mumbai,Male,27.6,10,65177.6,4.5,Silver,No,2024-01-09,Card|Cash
+2135,Kabir Verma,Fashion,Pune,Male,37.9,6,49437.4,2.1,Gold,Yes,2024-11-12,Discount|Laptop
+2136,Diya Mehta,Electronics,Nagpur,Female,41.3,3,68903.0,4.3,Silver,Yes,2024-12-08,Member|Mobile|Festival
+2137,Pooja Deshmukh,Home,Bengaluru,Male,48.2,2,72070.5,4.5,Silver,No,2024-01-22,Member
+2138,Sam Jadhav,Beauty,pune,Male,,5,82874.6,4.6,Gold,No,2024-02-15,Cash
+2139,Anjali Iyer,Electronics,Nagpur,Female,52.2,6,69838.6,1.9,Silver,Yes,2024-05-06,UPI|Discount
+2140,Sam Jadhav,Electronics,Mumbai,Female,22.5,7,52733.4,2.9,Bronze,Yes,2024-07-22,Festival|Member
+2141,Tara Shinde,Sports,Pune,Female,24.6,3,55165.4,4.3,Gold,No,2024-09-23,Member|Cash
+2142,Neha Joshi,Beauty,pune,Male,31.3,4,3692.2,2.2,Silver,No,2024-05-23,Cash|Member
+2143,Pooja Deshmukh,Electronics,pune ,Male,25.8,3,,3.0,Bronze,No,2024-02-21,Discount|Member
+2144,Karan Pawar,Electronics,Solapur,Male,52.7,9,70760.0,,Silver,No,2024-05-12,Cash|Discount
+2145,Sneha Nair,Fashion,Solapur,Male,56.5,6,23831.9,4.5,Gold,No,2024-10-08,Mobile|Laptop
+2146,Amit Patil,Fashion,pune ,Female,54.8,9,16564.7,4.3,Bronze,Yes,2024-04-05,Member|Mobile|Card
+2147,Sam Jadhav,Home,pune,Male,21.0,9,60175.3,4.4,Gold,Yes,2024-08-05,Festival|Cash
+2148,Sam Jadhav,Home, Nagpur,Male,,5,27300.2,2.3,Silver,No,2024-08-24,Laptop|UPI
+2149,Karan Pawar,Home,Pune,Female,39.9,3,29875.4,3.2,Silver,No,2024-10-12,Discount|Mobile|Festival
+2150,Sneha Nair,Fashion,pune ,Female,23.2,5,2009.8,3.1,Bronze,Yes,2024-07-23,UPI
+2151,Rohan Kulkarni,Home,pune,Female,42.3,8,74133.5,4.0,Bronze,Yes,2024-09-16,Member|Laptop|Card
+2152,Kabir Verma,Electronics,Hyderabad,Male,46.5,5,48787.8,2.6,Silver,No,2024-09-26,Mobile|Festival
+2153,Rohan Kulkarni,Fashion,Nagpur,Female,,6,34965.5,3.2,Gold,Yes,2024-11-27,Card|Festival|Discount
+2154,Pooja Deshmukh,Home,Mumbai,Male,39.1,2,13346.5,2.7,Silver,Yes,2024-04-25,Member|Card|Laptop
+2155,Tara Shinde,Electronics,pune ,Female,23.1,8,54369.9,4.2,Silver,No,2024-04-22,Discount|Cash
+2156,Vikram Singh,Home,Mumbai,Female,31.9,2,4059.9,3.2,Silver,No,2024-10-28,Cash|Laptop|Discount
+2157,Vikram Singh,Grocery, Nagpur,Male,26.4,3,63800.3,3.5,Gold,No,2024-02-17,Card|Discount
+2158,Kabir Verma,Home, Nagpur,Female,32.8,4,19463.6,2.8,Gold,No,2024-08-17,Member|Mobile|Discount
+2159,Tara Shinde,Grocery,Hyderabad,Female,57.1,7,,4.4,Silver,Yes,2024-12-12,Festival|Mobile|UPI
+2160,Anjali Iyer,Home,Solapur,Female,40.9,9,29964.8,3.3,Bronze,Yes,2024-02-19,Card|UPI
+2161,Amit Patil,Sports,pune ,Male,22.2,6,32399.4,4.5,Gold,No,2024-02-02,Laptop
+2162,Sam Jadhav,Sports,Pune,Female,46.8,2,61753.3,3.0,Silver,Yes,2024-09-17,UPI
+2163,Anjali Iyer,Beauty,Solapur,Male,,7,66365.8,4.8,Silver,No,2024-04-19,Festival|Member|Cash
+2164,Amit Patil,Sports,pune,Female,50.1,1,48894.1,5.0,Silver,No,2024-09-05,Card|UPI
+2165,Neha Joshi,Sports,Solapur,Female,33.7,5,8593.9,3.3,Bronze,No,2024-03-11,Mobile
+2166,Pooja Deshmukh,Home,Pune,Female,21.6,9,,2.7,Gold,No,2024-09-15,Discount
+2167,Rohan Kulkarni,Fashion,Nagpur,Female,37.7,2,14643.7,3.0,Silver,Yes,2024-02-22,Laptop|Discount
+2168,Vikram Singh,Fashion, Nagpur,Female,30.2,8,53089.5,,Gold,No,2024-04-23,Cash|Member
+2169,Sneha Nair,Grocery,Nagpur,Female,55.5,6,57776.4,4.9,Silver,Yes,2024-10-16,Member
+2170,Diya Mehta,Fashion,pune ,Male,25.7,5,24220.6,4.4,Silver,Yes,2024-02-17,Mobile
+2171,Vihaan More,Electronics,Solapur,Male,59.8,10,56771.9,4.4,Gold,No,2024-08-26,Card|UPI
+2172,Aarav Sharma,Beauty,pune ,Female,47.6,7,42052.8,2.2,Bronze,No,2024-01-15,Cash|Member|Festival
+2173,Meera Rao,Sports,Nagpur,Female,27.3,6,38410.7,2.6,Bronze,Yes,2024-03-17,Member|Festival
+2174,Diya Mehta,Beauty, Nagpur,Male,59.2,2,24309.4,3.9,Gold,No,2024-07-15,Member
+2175,Rohan Kulkarni,Electronics,Bengaluru,Female,33.0,4,64537.8,4.6,Gold,No,2024-10-02,Member|UPI
+2176,Karan Pawar,Sports,Hyderabad,Female,49.9,8,11003.8,3.6,Silver,No,2024-09-15,Member|Cash
+2177,Rohan Kulkarni,Grocery,pune ,Female,38.0,1,37397.8,2.1,Silver,Yes,2024-11-26,Mobile
+2178,Vihaan More,Electronics,pune ,Male,,10,,4.5,Gold,Yes,2024-05-24,Card
+2179,Karan Pawar,Electronics,Bengaluru,Female,40.4,9,58153.6,4.5,Gold,Yes,2024-01-13,Laptop
+2180,Amit Patil,Beauty,pune,Female,39.7,6,42133.8,2.7,Gold,No,2024-05-27,Card|Laptop|Member
+2181,Anjali Iyer,Home,pune,Male,26.9,10,57205.6,4.2,Bronze,No,2024-01-24,Discount|Mobile|Card
+2182,Diya Mehta,Beauty,Nagpur,Female,28.8,4,5292.3,2.7,Bronze,No,2024-04-19,Cash|Member|Mobile
+2183,Amit Patil,Beauty,pune ,Male,45.6,2,34504.5,4.7,Bronze,No,2024-02-02,Member|Card
+2184,Amit Patil,Fashion, Nagpur,Female,51.6,8,51543.6,2.3,Gold,Yes,2024-07-12,Cash|Card
+2185,Anjali Iyer,Electronics,Mumbai,Female,26.6,5,2141.9,3.2,Gold,Yes,2024-12-03,Festival|Discount|UPI
+2186,Sneha Nair,Beauty,Nagpur,Female,23.9,7,26668.5,4.8,Silver,No,2024-09-02,Discount|Member|Mobile
+2187,Vikram Singh,Electronics,Nagpur,Female,52.7,2,19138.0,2.5,Bronze,Yes,2024-02-16,Festival|UPI
+2188,Kabir Verma,Fashion,Hyderabad,Female,56.0,3,12959.1,3.2,Bronze,Yes,2024-01-10,Discount|Card|Cash
+2189,Vikram Singh,Electronics,pune ,Male,34.9,1,22835.9,2.9,Bronze,Yes,2024-07-06,Card|Mobile|UPI
+2190,Meera Rao,Beauty,pune,Male,53.3,1,28898.2,1.9,Bronze,Yes,2024-03-25,Cash|Member|Festival
+2191,Aarav Sharma,Electronics,pune,Male,32.0,5,2145.4,2.0,Gold,No,2024-11-24,Member
+2192,Karan Pawar,Sports,Solapur,Male,21.1,8,63875.7,3.4,Silver,No,2024-11-14,Mobile
+2193,Tara Shinde,Fashion,MUMBAI,Female,50.8,2,16170.5,2.6,Silver,No,2024-06-13,Member|Mobile|Laptop
+2194,Diya Mehta,Home,MUMBAI,Female,55.3,2,33247.3,5.0,Silver,Yes,2024-08-28,Festival|Mobile
+2195,Karan Pawar,Electronics,MUMBAI,Male,44.8,4,60256.6,3.0,Gold,Yes,2024-07-13,Card|Cash
+2196,Sam Jadhav,Beauty,Hyderabad,Female,48.1,9,43271.9,1.9,Bronze,No,2024-02-22,Member|Mobile
+2197,Vikram Singh,Fashion, Nagpur,Female,56.5,3,71085.1,4.8,Gold,No,2024-11-28,Mobile
+2198,Vihaan More,Beauty,MUMBAI,Female,39.3,7,68817.7,4.5,Bronze,Yes,2024-09-05,Card|Laptop|Member
+2199,Kabir Verma,Beauty,Bengaluru,Male,40.9,8,7518.3,3.9,Gold,No,2024-11-28,Card|Member
+2200,Vihaan More,Electronics,Pune,Male,34.6,6,73457.3,4.3,Silver,No,2024-06-04,Card|Member
+2176,Karan Pawar,Sports,Hyderabad,Female,49.9,8,11003.8,3.6,Silver,No,2024-09-15,Member|Cash
+2126,Vihaan More,Fashion,Nagpur,Male,61.9,10,,3.0,Silver,No,2024-03-16,Festival|Discount
+2107,Diya Mehta,Electronics,pune ,Female,38.9,10,78569.3,2.3,Bronze,Yes,2024-09-16,Mobile
+2182,Diya Mehta,Beauty,Nagpur,Female,28.8,4,5292.3,2.7,Bronze,No,2024-04-19,Cash|Member|Mobile
+2114,Rohan Kulkarni,Sports,MUMBAI,Male,48.6,5,47957.0,2.8,Silver,Yes,2024-05-23,Festival
+2043,Tara Shinde,Electronics,Nagpur,Female,60.6,8,,4.2,Gold,Yes,2024-11-25,Discount
+2022,Pooja Deshmukh,Fashion,pune,Male,45.2,6,34744.7,2.8,Bronze,No,2024-07-05,Mobile|Cash
+2145,Sneha Nair,Fashion,Solapur,Male,56.5,6,23831.9,4.5,Gold,No,2024-10-08,Mobile|Laptop
